@@ -4,6 +4,8 @@
 - IEEE Transactions on Smart Grid
 - IEEE Transactions on Sustainable Energy
 - IEEE Transactions on Energy Markets, Policy, and Regulation
+- IEEE Transactions on Transportation Electrification
+- IEEE Transactions on Systems, Man, and Cybernetics: Systems
 - IEEE Power Engineering Letters
 - International Journal of Electrical Power and Energy Systems
 - IEEE Systems Journal
